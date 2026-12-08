@@ -1,7 +1,7 @@
 # Hi, I'm Klender Carrasco <img src="https://i.giphy.com/w1OBpBd7kJqHrJnJ13.webp" width="28px" alt="Waving hand" />
 
 <a href="https://www.credly.com/badges/422dab74-fb3b-4402-9c0e-a0658a2327fd/linked_in_profile" target="_blank">
-  <img alt="GitHub Foundations certification badge" src="https://images.credly.com/size/120x120/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png" align="right" />
+  <img alt="GitHub Foundations certification badge" src="https://images.credly.com/size/120x120/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png" align="right" height="128px" width="128px" />
 </a>
 
 **Senior Web Engineer** · MSc in Software Engineering · Remote, working with US teams
